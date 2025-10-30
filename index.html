@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Papier Ciseaux - Affrontez l'IA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo.svg" alt="Logo" style="width: 60px; height: 60px; margin-bottom: 15px;">
+            <h1><i class="fas fa-hand-rock"></i> Pierre Papier Ciseaux</h1>
+            <p class="subtitle">Best of 5</p>
+        </header>
+
+        <main>
+            <div class="stats-bar">
+                <div class="stat">
+                    <i class="fas fa-user"></i>
+                    <span>Vous: <span id="playerScore">0</span></span>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-robot"></i>
+                    <span>IA: <span id="aiScore">0</span></span>
+                </div>
+            </div>
+
+            <div class="battle-area">
+                <div class="player-choice">
+                    <div class="choice-display" id="playerDisplay">
+                        <i class="fas fa-hand-rock"></i>
+                    </div>
+                    <p>Votre choix</p>
+                </div>
+
+                <div class="vs-divider">
+                    <span>VS</span>
+                </div>
+
+                <div class="ai-choice">
+                    <div class="choice-display" id="aiDisplay">
+                        <i class="fas fa-question"></i>
+                    </div>
+                    <p>Choix IA</p>
+                </div>
+            </div>
+
+            <div class="choices">
+                <button class="choice-btn" onclick="playRound('rock')">
+                    <i class="fas fa-hand-rock"></i>
+                    <span>Pierre</span>
+                </button>
+                <button class="choice-btn" onclick="playRound('paper')">
+                    <i class="fas fa-hand-paper"></i>
+                    <span>Papier</span>
+                </button>
+                <button class="choice-btn" onclick="playRound('scissors')">
+                    <i class="fas fa-hand-scissors"></i>
+                    <span>Ciseaux</span>
+                </button>
+            </div>
+
+            <div class="result" id="result"></div>
+
+            <div class="game-controls">
+                <button class="neuromorphic-btn" onclick="resetGame()">
+                    <i class="fas fa-redo"></i>
+                    <span>Nouvelle Partie</span>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
